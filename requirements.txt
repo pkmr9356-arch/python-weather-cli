@@ -1,0 +1,2 @@
+# Minimal requirements for Python Weather CLI
+argparse
